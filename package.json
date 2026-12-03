@@ -1,0 +1,16 @@
+{
+  "name": "workpulse",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/shared",
+    "web",
+    "mobile"
+  ],
+  "scripts": {
+    "build:shared": "npm --workspace=@workpulse/shared run build",
+    "build:web": "npm --workspace=@workpulse/shared run build && npm --workspace=web run build",
+    "typecheck:web": "npm --workspace=web run typecheck",
+    "typecheck:mobile": "npm --workspace=mobile run typecheck"
+  }
+}
